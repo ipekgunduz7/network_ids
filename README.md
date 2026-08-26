@@ -36,3 +36,5 @@ The **CIC-IDS2017** dataset is a publicly available benchmark containing labeled
 
 ## ⚠️ Scope
 This is a **batch classification study** with a focus on rigorous model evaluation. It does not perform real-time packet capture, but demonstrates how to handle large, imbalanced, and multi-class security datasets.
+
+> **Note:** The raw CIC-IDS2017 dataset (MachineLearningCVE folder) is **excluded from GitHub** due to its large size (1.27 GB). To reproduce the results, download the dataset from the official source and place it in a folder named `MachineLearningCVE` inside the project directory. Then run `clean_raw_cic_data.py` to generate the cleaned data.
